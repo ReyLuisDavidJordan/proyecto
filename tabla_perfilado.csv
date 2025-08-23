@@ -1,0 +1,10 @@
+,valor
+columnas,"{'country': 'object', 'date': 'object', 'new_cases': 'float64', 'people_vaccinated': 'float64', 'excess_mortality_cumulative': 'float64'}"
+new_cases_min,0
+new_cases_max,59470
+new_cases_missing_pct,1.2603005332040718
+people_vaccinated_min,17
+people_vaccinated_max,30563708
+people_vaccinated_missing_pct,60.83373727581193
+fecha_min,2020-01-01 00:00:00
+fecha_max,2025-12-28 00:00:00
