@@ -1,0 +1,7 @@
+[32m2025-08-21 21:37:36 +0000[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - e2d90147-6a2e-4774-b188-4cffbad4e5ff - 86417 - LOGS_CAPTURED - Started capturing logs in process (pid: 86417).
+[32m2025-08-21 21:37:36 +0000[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - e2d90147-6a2e-4774-b188-4cffbad4e5ff - 86417 - leer_datos - STEP_START - Started execution of step "leer_datos".
+[32m2025-08-21 21:37:36 +0000[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - e2d90147-6a2e-4774-b188-4cffbad4e5ff - 86417 - leer_datos - STEP_OUTPUT - Yielded output "result" of type "Any". (Type check passed).
+[32m2025-08-21 21:37:36 +0000[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - e2d90147-6a2e-4774-b188-4cffbad4e5ff - leer_datos - Writing file at: /workspaces/proyecto/.tmp_dagster_home_ehfat4ca/storage/leer_datos using PickledObjectFilesystemIOManager...
+[32m2025-08-21 21:37:36 +0000[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - e2d90147-6a2e-4774-b188-4cffbad4e5ff - 86417 - leer_datos - ASSET_MATERIALIZATION - Materialized value leer_datos.
+[32m2025-08-21 21:37:36 +0000[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - e2d90147-6a2e-4774-b188-4cffbad4e5ff - 86417 - leer_datos - HANDLED_OUTPUT - Handled output "result" using IO manager "io_manager"
+[32m2025-08-21 21:37:37 +0000[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - e2d90147-6a2e-4774-b188-4cffbad4e5ff - 86417 - leer_datos - STEP_SUCCESS - Finished execution of step "leer_datos" in 420ms.
